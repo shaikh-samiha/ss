@@ -112,3 +112,7 @@ each controller file.
 - Admin role for managing doctors and viewing platform-wide stats
 - Doctor profile photos and patient reviews
 - Calendar view instead of the flat slot list
+
+- ## Contribution
+
+Initial documentation improvements.
